@@ -1,0 +1,132 @@
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  background:url('images/Fighting\ Game\ Characters\ -\ Database\ _\ TFG_files/bg-red-dark.png') center/cover;
+}
+
+body {
+  font-family: Arial, sans-serif;
+   /* background:url('images/Fighting\ Game\ Characters\ -\ Database\ _\ TFG_files/bg-red-dark.png') center/cover; */
+
+  color: #fff;
+}
+
+header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  
+  position: sticky;
+  top: 0;
+  z-index: 1000;
+}
+
+header .logo {
+  font-size: 24px;
+  font-weight: bold;
+}
+
+header nav a {
+  margin-left: 20px;
+  text-decoration: none;
+  color: #fff;
+  font-weight: 500;
+}
+
+header nav a:hover {
+  color: #ff9f0a;
+}
+
+/* HERO */
+.hero {
+  height: 300px;
+ 
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+
+.hero h1 {
+  font-size: 42px;
+  margin-bottom: 8px;
+}
+
+.hero p {
+  font-size: 18px;
+  color: #ccc;
+}
+
+/* CARDS */
+.content-section {
+  padding: 40px 30px;
+  text-align: center;
+}
+
+.cards {
+  display: flex;
+  justify-content: center;
+  gap: 20px;
+  flex-wrap: wrap;
+}
+
+.card {
+  background: #1a1a1a;
+  width: 220px;
+  border-radius: 10px;
+  padding: 15px;
+  transition: 0.3s;
+}
+
+.card:hover {
+  transform: scale(1.05);
+}
+
+.card-img {
+  height: 120px;
+  background: #333;
+  border-radius: 6px;
+  margin-bottom: 12px;
+}
+
+/* CONTACT FORM */
+#contactForm {
+  color: #000;
+  display: flex;
+  flex-direction: column;
+  width: 300px;
+  margin: auto;
+}
+
+#contactForm input,
+#contactForm textarea {
+  margin: 8px 0;
+  padding: 10px;
+  border: none;
+  border-radius: 4px;
+  color: #ccc;
+}
+
+#contactForm button {
+  padding: 10px;
+  background: #ff9f0a;
+  border: none;
+  color: #000;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+#contactForm button:hover {
+  background: #e88d00;
+}
+
+/* FOOTER */
+footer {
+  text-align: center;
+  padding: 15px;
+ 
+  margin-top: 30px;
+}
